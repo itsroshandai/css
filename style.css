@@ -1,0 +1,58 @@
+/* div{                      tag selector
+    border:2px solid black;
+}  */
+*{                          /*universal selector*/
+    margin: 10;
+    padding: 20;
+    box-sizing: border-box;
+}
+.a{
+    border:2px solid black;/*class selector*/
+}
+.b{
+    border: 1px solid blue;
+}
+#c{
+    border:2px solid purple;/*id selector*/
+}
+p,h1{                           /*group selector*/
+    text-align: center;
+}
+div p,div h1{                   /*child selector*/
+    text-align: right;
+}
+div:hover{                      /*pseudo selector*/
+    border: 5px solid pink;
+    color: blueviolet;
+}
+.first{
+    border-radius: 50px;
+    /* border-top: 2px solid black;
+    border-bottom: 3px dotted red;
+    border-right: 4px dashed pink;
+    border-left: 5px dotted blue; */
+    border: 10px solid green;
+    border-width: 3px;
+    height: 100px;
+    background-color: rgb(244, 209, 209);
+    background-image:url(https://th.bing.com/th/id/OIP.pegfGc8sWHh2_RuwiuAknwHaHZ?w=108&h=108&c=1&bgcl=50412d&r=0&o=7&dpr=1.6&pid=ImgRC&rm=3);
+    background-repeat: no-repeat;
+}
+html{                   /*root tag */
+    font-size: 30px;
+}
+.second{
+    border: 2px solid black;
+    width: 50%;
+    font-size: 20px;
+}
+.parent{
+    border: 2px solid red;
+    width: 100px;
+    font-size: 5em;
+}
+.third{
+    border: 2px solid blue;
+    width: 80vw;
+    font-size: 10%;
+}

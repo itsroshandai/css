@@ -1,0 +1,52 @@
+These control how text is displayed:
+
+color → Sets the text color.
+
+text-align
+
+left, right, center, justify
+
+text-decoration
+
+none, underline, overline, line-through
+
+text-transform
+
+uppercase, lowercase, capitalize
+
+text-indent → Indents the first line of a paragraph.
+
+letter-spacing → Space between letters.
+
+word-spacing → Space between words.
+
+line-height → Vertical spacing between lines.
+
+
+font-family
+
+Defines the typeface (e.g., Arial, Times New Roman, sans-serif).
+
+Best practice: use a fallback list → font-family: Arial, Helvetica, sans-serif;
+
+font-size
+
+Can be in px, em, %, rem.
+
+Example: font-size: 16px;
+
+font-style
+
+normal, italic, oblique
+
+font-weight
+
+normal, bold, or numeric values (100–900)
+
+font-variant
+
+normal, small-caps
+
+font (shorthand)
+
+Combines multiple properties in one line:

@@ -1,0 +1,49 @@
+/* .box{
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    padding: 10px;
+    padding-top: 20px;
+    margin-bottom: 150px;
+}
+.box1{
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    padding: 10px;
+    padding-top: 2px;
+    margin: auto;
+    margin-top: 200px;
+} */
+/* here while there is collision of margins the margin collaps and apply the higher margin only collapsing the lower margin and addition to the while having both margin same as 50px it wont addup to make space of 100px i.e.gap between two boxes is 50px only */
+/* margin:auto; this will centerlizes the box by providing the equal margin for both left and right */
+.background{
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 3px;
+    height:500px;
+    width: 800px;
+    background-color: black;
+    color: white;
+    background-image: url(https://th.bing.com/th?id=ORMS.f306e52d93a660d4839175f356b8721f&pid=Wdp&w=268&h=140&qlt=90&c=1&rs=1&dpr=1.25&p=0);
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-position: top center;
+    background-position: top right;
+    background-position: center left;
+    background-position: center right;
+    background-position: bottom left;
+    background-position: bottom center;
+    background-position: bottom right;
+    background-position: 100px 200px;
+    background-position: 200px;
+    background-position: center;
+    background-size: auto;
+    background-size: contain;
+    background-size: cover;
+
+
+
+}
