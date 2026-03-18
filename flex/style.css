@@ -1,7 +1,7 @@
 .parent{
     border: 2px solid black;
-    height: 900px;
-    width: 1000px;
+    height: 100vh;
+    width: 100vw;
     display: flex;
     /* flex-direction: row;
     flex-direction: row-reverse;
@@ -10,10 +10,30 @@
     /* justify-content: flex-start;
     justify-content: center;
     justify-content: end; */
-    justify-content: space-around;
+    /* justify-content: space-around;
     justify-content: space-between;
-    justify-content: space-evenly;
-
+    justify-content: space-evenly; */
+    /* justify-content: baseline;
+    justify-content: center;
+    justify-content: end;
+    align-items: baseline;
+    align-items: center;
+    align-items: end; */
+    /* at the center */
+    /* justify-content: center;
+    align-items: center; */
+    /* flex-wrap: nowrap; */
+    flex-wrap: wrap;
+    /* flex-wrap: wrap-reverse; */
+    align-content: baseline;
+    /* align-content: center;
+    align-content: end; */
+    /* align-content: space-around;
+    align-content: space-between;
+    align-content: space-evenly; */
+    row-gap: 10px;
+    column-gap: 10px;
+    gap: 20px;
 }
 .box{
     border: 2px solid red;

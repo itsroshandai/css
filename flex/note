@@ -2,3 +2,5 @@ flex is mainly for 1d
 it makes blocks to inline-block
 row is main axis
 verticle is cross axis
+align-item is just for one row
+when it need to deal with multiple row use align-content
