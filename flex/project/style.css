@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding:0;
+}
+header{
+    padding: 20px;
+    border: 2px solid balck;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+}
+ul{
+    display: flex;
+    gap: 70px;
+
+}
+ul li{
+    list-style: none;
+}
+a{
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+.contact{
+    background-color: aqua;
+    padding: 10px;
+    border-radius: 50px;
+}

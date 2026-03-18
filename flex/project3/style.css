@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding:0;
+}
+header{
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 150px;
+    padding-right: 150px;
+    border: 2px solid balck;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+.na{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;}
+ul{
+    display: flex;
+    gap: 10px;
+
+}
+ul li{
+    list-style: none;
+}
+a{
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+.contact{
+    background-color: aqua;
+    padding: 10px;
+    border-radius: 50px;
+}
