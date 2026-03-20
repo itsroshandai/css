@@ -1,0 +1,22 @@
+.transform{
+    border: 2px solid black;
+    height: 100px;
+    width: 12vw;
+    margin: auto;
+}
+.transform:hover{
+    /* transform: translateX(300px);
+    transform: translateY(300px); */
+    /* transform: perspective(300px) translateZ(100px); */
+
+    /* transform: skewX(300deg); */
+    /* transform: skewY(20deg); */
+
+    /* transform: rotateX(30deg); */
+    /* transform: rotateY(30deg); */
+    /* transform: rotateZ(30deg); */
+
+    /* transform: scaleX(2); */
+    /* transform: scaley(2); */
+    /* transform: perspective(4px)rotateX(4deg)scaleZ(2); */
+}

@@ -1,0 +1,26 @@
+.parent{
+    border: 2px solid red;
+    height: 500px;
+    width: 70vw;
+}
+.child{
+    border: 2px solid black;
+    height: 200px;
+    width: 20vw;
+    transition-property: all;
+    transition-duration: 2s;
+    /* transition-delay: 1s; */
+    transition-timing-function: linear;
+    transition-timing-function: ease;
+    /* slow fast slow */
+    transition-timing-function: ease-in;
+    /* slow fast fast */
+    transition-timing-function: ease-out;
+    /* fast fast slow */
+    transition-timing-function: ease-in-out;
+    /* 1ms 2ms 1ms */
+    
+}
+.child:hover{
+    transform:translateX(300px);
+}
