@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.road{
+    /* border: 3px solid black; */
+    height:99vh;
+    box-sizing: border-box;
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/040/165/448/small/spring-landscape-sky-blue-cloud-and-green-field-with-asphalt-highway-to-the-city-rural-empty-road-with-cityscape-horizon-beautiful-nature-scene-with-public-park-environmental-background-vector.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.car{
+    height: 500px;
+    width: 500px;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: end;
+    gap: 178px;
+    background-image: url("https://hum2d.com/wp-content/uploads/2021/01/police_car_SUV_back_view-800x726.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    animation-name:car ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes car {
+    0%{
+        transform:translateY(0px) scale(4,4);
+    }
+    /* 50%{
+        transform: translate(0,-200px) scale(2,2);
+    } */
+    100%{
+        /* transform: ; */
+        transform:translate(0,-200px) scale(0.1,0.1);
+    }
+}
